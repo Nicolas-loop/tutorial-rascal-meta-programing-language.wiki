@@ -1,8 +1,8 @@
-## Resumen
+# Resumen
 
 El archivo _Syntax.rsc_ contiene la definición completa de la gramática del DSL que modela planes de personas y sus tareas. La gramática está escrita en la sintaxis de Rascal y combina reglas léxicas (lexical), palabras reservadas (keyword) y reglas sintácticas (syntax). Su finalidad es proveer un parser fiable que convierta textos escritos en el DSL en un árbol de sintaxis (Planning) que luego pueden ser procesados por los módulos Plugin.rsc y Generator1.rsc.
 
-## Lógica del archivo
+# Lógica del archivo
 
 `layout Layout = WhitespaceAndComment* !>> [\ \t\n\r#];`
 `lexical WhitespaceAndComment = [\ \t\n\r] |`
@@ -28,7 +28,7 @@ El archivo _Syntax.rsc_ contiene la definición completa de la gramática del DS
 
 * Duration especifica un número entero y una unidad de tiempo (TimeUnit).
 
-# Acciones posibles
+### Acciones posibles
 
 `syntax Action = lunch:    LunchAction    lunchAction`
                `| meeting: MeetingAction meetingAction`
@@ -39,7 +39,7 @@ El archivo _Syntax.rsc_ contiene la definición completa de la gramática del DS
 `PaperAction – Report ID report (identificador del informe).`
 `PaymentAction – Pay INT amount euro (cantidad a pagar en euros).`
 
-# Unidades de tiempo
+### Unidades de tiempo
 
 `syntax TimeUnit = minute: Minute minute`
                 `| hour:   Hour hour`
@@ -52,7 +52,7 @@ El archivo _Syntax.rsc_ contiene la definición completa de la gramática del DS
 
 Define las unidades admitidas para la duración de una tarea.
 
-# Tokens
+### Tokens
 
 `lexical INT    = ([-0-9][0-9]* !>> [0-9]);`
 `lexical STRING = """ !["\n]* """;`
@@ -63,7 +63,7 @@ Define las unidades admitidas para la duración de una tarea.
 
 Si un ID coincide con una palabra reservada, se clasifica como Reserved.
 
-# Palabras reservadas
+### Palabras reservadas
 
 `keyword Reserved = "Person" | "Task" | "priority" | "duration" |`
                    `"Lunch" | "Meeting" | "Report" |`
@@ -72,7 +72,7 @@ Si un ID coincide con una palabra reservada, se clasifica como Reserved.
 
 Estas palabras no pueden usarse como identificadores libres.
 
-## Implementaciones soportadas
+# Implementaciones soportadas
 
 * Soporte de comentarios multilínea.
 
@@ -82,7 +82,7 @@ Estas palabras no pueden usarse como identificadores libres.
 
 * Pruebas unitarias del framework de pruebas de Rascal.
 
-## Errores comunes
+# Errores comunes
 
 * Texto que no sigue la gramática.
 
