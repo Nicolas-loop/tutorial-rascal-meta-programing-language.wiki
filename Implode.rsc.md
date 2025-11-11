@@ -1,7 +1,11 @@
-Implode.rsc ofrece una función que transforma el árbol de análisis (Tree) devuelto por el parser del DSL TDSL en el tipo de dato estructurado Planning definido en AST.rsc. Además, proporciona una utilidad para cargar directamente un archivo TDSL desde una ubicación (loc) y obtener el árbol tipado en una sola llamada.
+# Resumen
 
+El archivo _Implode.rsc_ ofrece una función que transforma el árbol de análisis (Tree) devuelto por el parser del DSL TDSL en el tipo de dato estructurado Planning definido en AST.rsc. Además, proporciona una utilidad para cargar directamente un archivo TDSL desde una ubicación (loc) y obtener el árbol tipado en una sola llamada.
+
+# Lógica del archivo
 
 implode(Tree pt)	Planning	
+
 Recibe un árbol de parseo genérico (pt) y lo “implode” (colapsa) a la estructura tipada Planning usando la regla de producción #Planning definida en Syntax.rsc.
 
 load(loc l)	Planning	
