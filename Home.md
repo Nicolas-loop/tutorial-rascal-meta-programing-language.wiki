@@ -6,3 +6,6 @@ A continuación podran encontrar una breve descripción de los archivos principa
 
 ### [Pom.xml](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Pom.xml)
 
+### [Main.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Main.rsc)
+
+### [Parser.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Parser.rsc)
