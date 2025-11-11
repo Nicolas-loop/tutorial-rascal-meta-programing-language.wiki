@@ -1,9 +1,9 @@
-## Resumen
+# Resumen
 
 El archivo _Plugin.rsc_ define y registra los services que amplían el lenguaje TDSL (un DSL de texto) dentro del entorno de Rascal. Genera automáticamente un archivo de salida a partir de un nodo raíz Planning. El módulo importa los componentes necesarios para el parsing (ParseTree), relaciones (Relation) y la lógica de generación (Generator1).
 
 
-## Lógica del archivo
+# Lógica del archivo
 
 `set[LanguageService] contribs() = {`
   `parser(start[Planning] (str program, loc src) {`
@@ -37,7 +37,7 @@ Implementa la lógica del comando: llama a generator1(p) (definido en Generator1
 
 Registra el lenguaje tdslLang para que se reconozca al iniciar.
 
-## Implementaciones soportadas
+# Implementaciones soportadas
 
 * Extender gen1 con atributos opcionales (ruta de salida, formato, flags).
 
@@ -48,7 +48,7 @@ Registra el lenguaje tdslLang para que se reconozca al iniciar.
 * Pruebas unitarias del framework de pruebas de Rascal.
 
 
-## Errores comunes
+# Errores comunes
 
 * La carpeta output/ no existe o la ruta del proyecto está mal configurada. Verificar que la estructura src/main/rascal/instance/output/ exista; crearla si es necesario.
 
