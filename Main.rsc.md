@@ -1,24 +1,35 @@
-# Resumen
+**Este archivo corresponde a la función main estándar de java** 
 
-La implementación actual de este archivo permite verificar que Rascal funciona correctamente. 
+Rascal esta basado en java. Por lo cual, hereda varias de sus características. En este caso, la función Main es una de ellas. Ahora bien, para este caso solo se deja el esqueleto en el archivo. En este sentido, este archivo no cumple una funcionalidad relevante por ahora.
 
-# Implementaciones soportadas
+## Esqueleto 
 
-* Añadir otras funciones o centralizar la ejecución de todo el proyecto en una única función Main. 
+```
+import IO;
 
-* Extender su funcionalidad para parsing, generación.
+int main(int testArgument=0) {
+    println("argument: <testArgument>");
+    return testArgument;
+}
+```
 
-* Modificar el número de argumentos para recibir varios.
 
-* Leer y escribir archivos. 
+## Implementaciones soportadas
+
+Como cualquier otra función main, esta pensada para que idealmente se centralice la ejecución general del proyecto. Aún así, algunas adiciones comunes son:
+
+* Añadir otras funciones auxiliares o centralizar la ejecución de todo el proyecto en una única función Main. 
+
+* Extender su funcionalidad para llamar parsing, generación.
+
+* Leer y escribir archivos o entradas y salidas en consola. 
 
 * Manejo de rutas y comprobación de archivos.
 
 * Capturar y reportar errores con mensajes sobre el error. 
 
-* Formatear la salida. 
+* Pruebas unitarias implementadas con el framework de Rascal (No visto en el curso).
 
-* Pruebas unitarias implementadas con el framework de Rascal.
 
 
 # Errores comunes
