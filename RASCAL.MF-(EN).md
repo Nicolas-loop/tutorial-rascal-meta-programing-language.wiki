@@ -1,5 +1,5 @@
-In this file you only have to put:
+This is a configuration file that Rascal use for itself. So, in this file you only have to put:
 
-Require-Libraries: |lib://dsl-project|
+`Require-Libraries: |lib://dsl-project|`
 
-On the 4th line of the file and leave the 5th line empty
+While leave the 5th line empty
