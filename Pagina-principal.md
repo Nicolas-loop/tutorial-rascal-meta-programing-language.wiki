@@ -29,3 +29,5 @@ A continuación encontrarás una breve explicación de los principales archivos 
 ### [Generator.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Generator.rsc)
 
 ### [Implode.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Implode.rsc)
+
+## Archivos de interfaz grafica
