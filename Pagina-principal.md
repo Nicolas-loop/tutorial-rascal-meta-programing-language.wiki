@@ -4,19 +4,19 @@ En caso de que estés buscando la versión en ingles de la wiki, la puedes encon
 
 A continuación encontrarás una breve explicación de los principales archivos del tutorial.
 
-### Archivos de Rascal
+## Archivos de Rascal
 
 ### [RASCAL.MF](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/RASCAL.MF)
 
-### Archivos de configuración del proyecto
+## Archivos de configuración del proyecto
 
 ### [Pom.xml](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Pom.xml)
 
-### Archivos estándar 
+## Archivos estándar 
 
 ### [Main.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Main.rsc)
 
-### Archivos de definición del lenguaje
+## Archivos de definición del lenguaje
 
 ### [Parser.rsc](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/Parser.rsc)
 
