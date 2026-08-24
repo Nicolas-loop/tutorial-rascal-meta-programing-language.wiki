@@ -1,1 +1,0 @@
-En caso de que estes buscando la versión en ingles de la wiki, la puedes encontrar [aquí](https://github.com/Nicolas-loop/tutorial-rascal-meta-programing-language/wiki)
