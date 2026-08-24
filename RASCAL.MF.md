@@ -1,5 +1,5 @@
-En este archivo solo se debe colocar / In this file you only have to put: 
+Este es un archivo usado por rascal para su configuración interna. Por lo cual y siguiendo las instrucciones dadas en el tutorial, en este archivo solo se debe colocar en la linea 4 lo siguiente:
 
-Require-Libraries: |lib://dsl-project|
+`Require-Libraries: |lib://dsl-project|`
 
-En la linea 4 del archivo y dejar la linea 5 vacía / On the 4th line of the file and leave the 5th line empty
+Mientras que la linea 5 debe estar vacia.
