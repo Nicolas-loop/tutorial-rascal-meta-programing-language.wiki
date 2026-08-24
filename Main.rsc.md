@@ -4,7 +4,7 @@ Rascal esta basado en java. Por lo cual, hereda varias de sus características. 
 
 ## Esqueleto 
 
-```
+```java
 import IO;
 
 int main(int testArgument=0) {
