@@ -10,13 +10,13 @@
 - [Implode.rsc](Implode.rsc)
 
 # Home
-- [RASCAL.MF (EN)](RASCAL.MF.en)
-- [Pom.xml (EN)](Pom.xml.en)
-- [Main.rsc (EN)](Main.rsc.en)
-- [Parser.rsc (EN)](Parser.rsc.en)
-- [Plugin.rsc (EN)](Plugin.rsc.en)
-- [Syntax.rsc (EN)](Syntax.rsc.en)
-- [AST.rsc (EN)](AST.rsc.en)
-- [Generator.rsc (EN)](Generator.rsc.en)
-- [Implode.rsc (EN)](Implode.rsc.en)
+- [RASCAL.MF (EN)](RASCAL.MF (EN))
+- [Pom.xml (EN)](Pom.xml (EN))
+- [Main.rsc (EN)](Main.rsc (EN))
+- [Parser.rsc (EN)](Parser.rsc (EN))
+- [Plugin.rsc (EN)](Plugin.rsc (EN))
+- [Syntax.rsc (EN)](Syntax.rsc (EN))
+- [AST.rsc (EN)](AST.rsc (EN))
+- [Generator.rsc (EN)](Generator.rsc (EN))
+- [Implode.rsc (EN)](Implode.rsc (EN))
 
