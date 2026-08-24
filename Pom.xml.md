@@ -24,5 +24,9 @@ Los archivos pom son ampliamente usados en proyectos de java que usan las herram
 
 El código anterior corresponde a las dependencias del proyecto. Donde encontramos rascal, rascal y typepal. Esto le permite al compilador saber que debe buscar para ejecutar el proyecto de manera adecuada. 
 
-Para más información de la librería de typepal, puede encontrarlá [aqui](https://www.rascal-mpl.org/docs/Packages/org.rascalmpl.typepal/).
+Para más información de la librería de typepal, puede encontrarla [aqui](https://www.rascal-mpl.org/docs/Packages/org.rascalmpl.typepal/).
 Para información de otras librerias u otros paquetes, dirigirse [aqui](https://www.rascal-mpl.org/docs/Packages/).
+
+## Problemas con proyectos creados en MacOS
+
+En algunos casos los proyectos de rascal creados desde MacOS no generan un archivo pom.xml de manera automática. Esto puede generar problemas al momento de ejecutar el proyecto en computadores con Windows. En estos casos se recomienda añadir manualmente el archivo pom.cml
