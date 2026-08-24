@@ -1,4 +1,4 @@
-# Pagina Principal
+# [Pagina Principal](Pagina Principal)
 - [RASCAL.MF](RASCAL.MF)
 - [Pom.xml](Pom.xml)
 - [Main.rsc](Main.rsc)
@@ -9,7 +9,7 @@
 - [Generator.rsc](Generator.rsc)
 - [Implode.rsc](Implode.rsc)
 
-# Home
+# [Home](Home)
 - [RASCAL.MF (EN)](RASCAL.MF-(EN))
 - [Pom.xml (EN)](Pom.xml-(EN))
 - [Main.rsc (EN)](Main.rsc-(EN))
