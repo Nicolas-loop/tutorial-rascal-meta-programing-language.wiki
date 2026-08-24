@@ -1,4 +1,4 @@
-# [Pagina Principal](Pagina Principal)
+# [Pagina Principal](Pagina-Principal)
 - [RASCAL.MF](RASCAL.MF)
 - [Pom.xml](Pom.xml)
 - [Main.rsc](Main.rsc)
