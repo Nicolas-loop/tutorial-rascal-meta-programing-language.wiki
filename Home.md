@@ -1,6 +1,8 @@
-Bienvenidos a la wiki del Tutorial de Rascal Meta Programing Language / Welcome to the Tutorial Rascal Meta Programing Language wiki4
+Welcome to the Tutorial Rascal Meta Programing Language wiki4
 
-A continuación podran encontrar una breve descripción de los archivos principales / Next you will find a short description of the main files :
+If you are looking for the spanish version of the wiki, you can find if [here](https://github.com/Nicolas-loop/tutorial-rascal-meta-programing-language/wiki/Pagina-principal)
+
+Next you will find a short description of the main files :
 
 ### [RASCAL.MF](https://github.com/Nicolas-loop/Tutorial-Rascal-Meta-Programing-Language/wiki/RASCAL.MF-(EN))
 
