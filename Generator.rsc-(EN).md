@@ -1,0 +1,1 @@
+Generate words of the language
